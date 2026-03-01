@@ -1,2 +1,2 @@
-# java-multiThreading
+# Java Multithreading
 Repository for java multithreading questions
